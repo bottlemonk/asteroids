@@ -1,0 +1,90 @@
+html,
+body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #05070d;
+}
+
+#game {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* --- HUD ------------------------------------------------------------------ */
+
+#hud {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: space-between;
+  padding: 14px 18px;
+  font: 700 16px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  letter-spacing: 1px;
+  color: #9fdcff;
+  text-shadow: 0 0 8px rgba(127, 212, 255, 0.5);
+  pointer-events: none;
+  user-select: none;
+}
+
+#hud-lives {
+  position: fixed;
+  top: 40px;
+  left: 18px;
+  font: 700 15px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  letter-spacing: 4px;
+  color: #ffd27f;
+  text-shadow: 0 0 8px rgba(255, 210, 127, 0.45);
+  pointer-events: none;
+  user-select: none;
+}
+
+#message {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  text-align: center;
+  pointer-events: none;
+  user-select: none;
+}
+
+#message-title {
+  font: 800 64px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  letter-spacing: 10px;
+  color: #d6f6ff;
+  text-shadow: 0 0 18px rgba(127, 212, 255, 0.8);
+}
+
+#message-sub {
+  font: 400 15px/1.7 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  letter-spacing: 2px;
+  color: #9fdcff;
+  padding: 0 24px;
+}
+
+/* --- FPS debug badge (bottom-left so it never fights the HUD) ------------ */
+
+#fps {
+  position: fixed;
+  bottom: 12px;
+  left: 12px;
+  padding: 6px 10px;
+  font: 13px/1.4 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color: #9fdcff;
+  background: rgba(5, 10, 20, 0.6);
+  border: 1px solid rgba(127, 212, 255, 0.25);
+  border-radius: 6px;
+  user-select: none;
+  pointer-events: none;
+}

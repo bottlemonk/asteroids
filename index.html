@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Asteroids</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <canvas id="game"></canvas>
+
+    <div id="hud" class="hidden">
+      <span id="hud-score">0</span>
+      <span id="hud-high">HIGH 0</span>
+      <span id="hud-wave">WAVE 1</span>
+    </div>
+    <div id="hud-lives" class="hidden"></div>
+
+    <div id="message">
+      <div id="message-title"></div>
+      <div id="message-sub"></div>
+    </div>
+
+    <div id="fps" aria-hidden="true"></div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
