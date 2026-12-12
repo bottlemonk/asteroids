@@ -1,6 +1,6 @@
 # Asteroids MVP Plan — three.js
 
-**Status:** Draft v1 (initial MVP plan)
+**Status:** ✅ MVP complete & shipped — live at https://bottlemonk.github.io/asteroids/
 **Date:** 2026-12-12
 **Working dir:** `asteroids/`
 
@@ -177,11 +177,12 @@ index.html         // canvas + HUD overlay markup
 **Done when:** feels good to play for 5 minutes straight. → Verified headlessly (scripts/verify-m4.mjs, 9 checks + renderer.info budget: 8 calls / 480 tris / 12 geometries / 5 programs). Bot playtest (scripts/playtest-bot.mjs, 75 s): wave 1 cleared in 28.3 s, wave 2 in 31.3 s, reached wave 3 with 5,440 pts and 0 deaths as a stationary turret — tunables from §5 hold, no changes needed.
 **Bugs found & fixed during M4:** headless Chrome stalls rAF frame production on *unconsumed* keydowns — fixed by consuming every keydown via `preventDefault()` in the input layer (also the correct behavior for a fullscreen game). `renderer.info.programs` is nullable in r187 types (optional-chained).
 
-### M5 — Ship it (½ day) 🟡 build/README/verification done 2026-12-12; deploy pending a hosting account
+### M5 — Ship it (½ day) ✅ done 2026-12-12
 - [x] `npm run build` → static bundle deployable to any host (GitHub Pages / Netlify) — verified via `vite preview` + scripts/verify-prod.mjs: PROD_OK (60 FPS, HUD live, debug hooks stripped, no page errors)
 - [x] README with controls + screenshot
 - [x] 60 FPS verified; no memory growth over 10 min (pools confirmed) — scripts/verify-m5.mjs, 10-min soak: 59.9 FPS avg (min 56), geometries 25→26, programs 4→4, heap growth 1.7 MB, max 31 draw calls, no errors. Turret bot reached wave 12 (score 51,640) — pool stability and escalating difficulty both confirmed.
-**Done when:** deployed URL plays. (Blocked only on a hosting account — the built `dist/` is upload-ready.)
+- [x] Deployed URL plays — **https://bottlemonk.github.io/asteroids/** (GitHub Pages from `gh-pages` branch; live check PROD_OK: 60 FPS, game starts, no page errors)
+**Done when:** deployed URL plays. → Live and verified.
 
 **Total estimate: ~5–6 working days** for a solid MVP.
 
@@ -207,4 +208,6 @@ UFO saucers · hyperspace · shields · touch controls · full-3D mode · WebGPU
 
 ## 9. Immediate next step
 
-Execute **M0**: scaffold Vite + TypeScript with `three@0.187.x`, get the dev server rendering a debug cube at 60 FPS.
+MVP shipped — play it at **https://bottlemonk.github.io/asteroids/**.
+
+Suggested follow-ups (post-MVP, from §8): UFO saucers, hyperspace, shields, touch controls, WebGPU renderer, bloom; and a human playtest pass to re-tune §5 (the turret bot reaches wave 12 in 10 min, suggesting the curve is forgiving).

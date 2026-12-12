@@ -6,6 +6,8 @@ assets) and all audio is synthesized with WebAudio (no sound files).
 
 ![Asteroids gameplay — ship thrusting through an asteroid field](m4-screenshot.png)
 
+**▶ Live playtest:** <https://bottlemonk.github.io/asteroids/> — also runs from the `gh-pages` branch of this repo.
+
 ## Play
 
 | Key | Action |
